@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wechatapilabs"
+version = "0.1.0"
+description = "WeChatAPI Labs 接口的 Python SDK：微信和企业微信收发消息、好友、群管理和回调校验。"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+dependencies = ["requests>=2.25"]
+keywords = ["wechat", "wecom", "wechat-api", "wechat-bot", "webhook", "chatbot"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Communications :: Chat",
+]
+
+[project.urls]
+Homepage = "https://wechatapilabs.com/zh/docs/"
+Source = "https://github.com/wechatapilabs/wechatapi-python"
+Issues = "https://github.com/wechatapilabs/wechatapi-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["wechatapilabs"]
