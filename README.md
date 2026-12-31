@@ -1,6 +1,6 @@
 # wechatapi-python
 
-[WeChatAPI Labs](https://wechatapilabs.com/zh/) 接口的 Python SDK。用代码收发微信和企业微信消息、管理好友和群、校验回调签名。
+[WeChatAPI Labs](https://wechatapilabs.com/zh/guide/wechat-api-python/) 接口的 Python SDK。用代码收发微信和企业微信消息、管理好友和群、校验回调签名。
 
 [接口文档](https://wechatapilabs.com/zh/docs/) · [English docs](https://wechatapilabs.com/docs/)
 
